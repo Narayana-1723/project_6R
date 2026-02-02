@@ -1,0 +1,126 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  width:100%;
+}
+
+body {
+  margin: 0;
+  background-color:rgb(81, 69, 70);
+}
+
+/* App container */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.header {
+  background: linear-gradient(90deg,red,blue);
+  border-bottom: 1px solid #ccc;
+  padding: 12px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Section */
+.section {
+  padding: 20px;
+  flex: 1;
+}
+
+.section h1 {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius:7px;
+}
+
+th {
+  background-color: #b30e6c;
+  border: 1px solid rosybrown;
+  padding: 8px;
+  text-align: left;
+  
+}
+
+td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  border-radius:7px;
+}
+
+/* Footer */
+.footer {
+  background: linear-gradient(90deg,red,blue);
+  border-top: 1px solid red;
+  text-align: center;
+  padding: 8px;
+  font-size: 14px;
+}
+
+/* Overlay */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(20, 15, 18, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Popup */
+.popup {
+  background-color: #ca0aa1;
+  border: 1px solid #d90909;
+  width: 400px;
+  max-width: 90%;
+}
+
+/* Popup header */
+.popupHeader {
+  background-color: #ef9bea;
+  border-bottom: 1px solid #ccc;
+  padding: 8px;
+  text-align: right;
+}
+
+.popupHeader button {
+  border: 1px solid #999;
+  background-color: #f10a0a;
+  cursor: pointer;
+  border-radius:20px;
+}
+
+/* Popup content */
+.popupSection {
+  padding: 10px;
+}
+
+.popupSection p {
+  display: flex;
+  justify-content: space-between;
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.popupSection span:first-child {
+  font-weight: bold;
+}
+
+/* Popup footer */
+.popupFooter {
+  height: 8px;
+}
